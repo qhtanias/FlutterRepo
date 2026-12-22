@@ -58,3 +58,6 @@ git push --force origin main
 7:10 PM 11/12/2026
 
 https://pub.dev/
+in_app_review
+flutter_gen_ai_
+a2ui_flutter
